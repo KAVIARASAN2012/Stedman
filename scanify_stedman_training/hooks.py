@@ -4,6 +4,9 @@ app_publisher = "Kodivian"
 app_description = " scanify_stedman_training"
 app_email = "harisankar356@gmail.com"
 app_license = "mit"
+fixtures = ["Sample Product"]
+
+
 
 # Apps
 # ------------------
